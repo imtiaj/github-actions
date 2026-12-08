@@ -1,5 +1,7 @@
 name: cicd second work flow
-on: push
+on: 
+  push:    
+  workflow_dispatch:
 jobs: 
   second_job_1:
     runs-on: ubuntu-latest
