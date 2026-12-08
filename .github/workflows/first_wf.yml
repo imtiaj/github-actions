@@ -1,0 +1,10 @@
+name: cicd first work flow
+on: workflow_dispatch
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello GitHub Action
+        run: echo "this is my first github action"
+      - name: end git-action
+        run: echo "end of hello git-action"
