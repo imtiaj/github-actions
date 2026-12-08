@@ -1,0 +1,13 @@
+name: cicd second work flow
+on: push
+jobs: 
+  second_job_1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Github Second Action
+        run: echo "my second github action starts from here"
+  second_job_2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: second job part 2
+        run: echo "this is the second part of my second github action"
