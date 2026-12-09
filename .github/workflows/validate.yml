@@ -1,0 +1,12 @@
+name: Validate File
+on: push
+jobs:
+  validate-files:
+    runs-on: ubuntu-latest
+    steps:
+      - name: get the repo
+        uses: actions/checkout@v3
+      - name: validate file
+        run: test -f index.html && echo "index.html exists" || (echo "index.html does not exist" && exit 1)
+      - name: validate file
+        run: test -f script.js && echo "script.js exists" || (echo "script.js does not exist" && exit 1)
